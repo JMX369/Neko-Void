@@ -51,7 +51,7 @@ BASE_SYSTEM="
     tmux
     xmirror
     vouru
-    soar-git
+    soar
 "
 MUSL_SYSTEM="
     base-system
@@ -186,8 +186,6 @@ GPU_DRIVERS="
 # ─────────────────────────────────────────────
 # Escritorio MATE
 # ─────────────────────────────────────────────
-=======
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 MATE_DESKTOP="
     engrampa
     firefox
@@ -196,13 +194,10 @@ MATE_DESKTOP="
     mate-tweak
     mate-polkit
     mate-terminal
-<<<<<<< HEAD
-=======
 	mate-netbook
 	mate-common
 	mate-applets
 	mate-indicator-applet
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     mpv
     pluma
     caja-wallpaper
@@ -219,11 +214,8 @@ MATE_DESKTOP="
     lightdm-gtk-greeter-settings
     libnotify
     numlockx
-<<<<<<< HEAD
     picom
-=======
 	mozo
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     nwg-look
 "
 #XFCE DESKTOP
@@ -264,7 +256,6 @@ XFCE="
     numlockx
 "
 LXQT="
-<<<<<<< HEAD
     kate
     mpv
     lxqt
@@ -274,7 +265,6 @@ LXQT="
     lightdm
     lightdm-webkit2-greeter
     lightdm-gtk-greeter-settings
-=======
     FeatherPad
     vlc
     lxqt-wayland
@@ -289,17 +279,13 @@ LXQT="
 	pavucontrol-qt
 	kvantum
 	sddm
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     gvfs-afc
     gvfs-mtp
     gvfs-smb
     udisks2
     firefox
-<<<<<<< HEAD
-=======
     qt6-wayland-client
 	qt6-wayland
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     qt6-virtualkeyboard
     qt6-svg
     qt6-multimedia
@@ -380,7 +366,7 @@ JWM="
     pluma
     arandr
     jwm
-    jwmkit-neko
+    jwmkit
     mpv
     pcmanfm
     sakura
@@ -397,7 +383,7 @@ JWM="
     xdg-desktop-portal
     xdg-desktop-portal-gtk
     mate-polkit
-    xfce4-screenshooter
+    azote
 "
 
 ICEWM="
