@@ -381,6 +381,7 @@ JWM="
     gvfs-smb
     udisks2
     firefox
+	picom
     xdg-desktop-portal
     xdg-desktop-portal-gtk
     mate-polkit
