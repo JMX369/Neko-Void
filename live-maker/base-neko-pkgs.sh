@@ -370,6 +370,7 @@ JWM="
     mpv
     pcmanfm
     sakura
+	sndio
     gpicview
     nwg-look
     atril
