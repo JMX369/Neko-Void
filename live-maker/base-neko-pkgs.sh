@@ -368,11 +368,11 @@ JWM="
     jwm
     jwmkit
     mpv
-    pcmanfm
+    spacefm
     sakura
 	sndio
     gpicview
-    nwg-look
+	lxappearance
     atril
     lightdm
     lightdm-gtk-greeter
@@ -380,7 +380,7 @@ JWM="
     gvfs-mtp
     gvfs-smb
     udisks2
-    firefox
+    eolie
 	picom
     xdg-desktop-portal
     xdg-desktop-portal-gtk
@@ -394,11 +394,11 @@ ICEWM="
     icewm
     pluma
     mpv
-    pcmanfm
+    spacefm
     sakura
     gpicview
-    nwg-look
-    atril
+	lxappearance    
+	atril
     lightdm
     lightdm-gtk-greeter
     gvfs-afc
@@ -409,7 +409,7 @@ ICEWM="
     xdg-desktop-portal
     xdg-desktop-portal-gtk
     mate-polkit
-    xfce4-screenshooter
+    azote
 "
 
 KDE="
@@ -574,10 +574,6 @@ SWAYFX="
     waybar
 "
 
-# ─────────────────────────────────────────────
-# Aplicaciones de escritorio
-# ─────────────────────────────────────────────
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # ─────────────────────────────────────────────
 # Aplicaciones de escritorio
 # ─────────────────────────────────────────────
