@@ -457,11 +457,8 @@ LABWC="
 	gvfs-afc
     gvfs-mtp
     gvfs-smb
-<<<<<<< HEAD
 	wlr-randr
-=======
 	wdisplays
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	xwayland-satellite
 	swaylock
 	labwc
@@ -470,13 +467,10 @@ LABWC="
 	foot
 	kanshi
 	xdg-desktop-portal
-<<<<<<< HEAD
 	xdg-desktop-portal-wlr
 	playerctl
-=======
 	xdg-desktop-portal-gtk
-	xdg-desktop-portal-wlr
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
+	xdg-desktop-portal-wlr)
 	nwg-look
 	gtk-update-icon-cache
 	wl-clipboard
@@ -484,11 +478,8 @@ LABWC="
 	mpv
 	ristretto
 	geany
-<<<<<<< HEAD
 	grim
 	slurp
-=======
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	gtksourceview
 	json-c
 	yad
@@ -497,10 +488,7 @@ LABWC="
 	gtkmm
 	pcmanfm
     wlr-randr
-<<<<<<< HEAD
     wdisplays
-=======
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 "
 
 NIRI="
@@ -513,10 +501,7 @@ NIRI="
     wlr-randr
     wdisplays
     caja
-<<<<<<< HEAD
-    wofi
-=======
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
+	wofi
     xwayland-satellite
 	emptty
 	niri
@@ -525,15 +510,12 @@ NIRI="
 	foot
 	xdg-desktop-portal
 	xdg-desktop-portal-wlr
-<<<<<<< HEAD
 	xdg-desktop-portal-gnome
 	wl-clipboard
 	mako
-=======
 	xdg-desktop-portal-gtk
 	xdg-desktop-portal-gnome
 	wl-clipboard
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	wlsunset
 	nwg-look
 	gtk-update-icon-cache
@@ -542,11 +524,8 @@ NIRI="
 	mpv
 	ristretto
 	geany
-<<<<<<< HEAD
 	grim
 	slurp
-=======
->>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	gtksourceview
 	json-c
 	yad
@@ -555,8 +534,6 @@ NIRI="
 	gtkmm
 "
 
-<<<<<<< HEAD
-=======
 SWAYFX="
     ristretto
     xarchiver
